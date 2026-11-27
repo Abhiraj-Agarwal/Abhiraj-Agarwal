@@ -62,10 +62,6 @@ A game-inspired learning engine designed to make algorithm practice more adaptiv
 
 A project focused on recommending learning paths and helping learners navigate skills and topics in a structured way.
 
-### 5. [Reuse-Aware Graph Learning for Efficient SBAR](https://github.com/Abhiraj-Agarwal/Reuse-Aware-Graph-Learning-over-Similar-Local-Subgraphs-for-Efficient-SBAR)
-**Graph learning / undergraduate research** · `Python`
-
-Research-oriented work exploring reuse-aware graph learning over similar local subgraphs for more efficient SBAR. See the repository for the current implementation and research details.
 
 > I keep this list selective. Visit my [GitHub repositories](https://github.com/Abhiraj-Agarwal?tab=repositories) for more projects and updates.
 
